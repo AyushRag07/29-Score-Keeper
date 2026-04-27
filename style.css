@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  background: rgb(3, 168, 83);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+
+.app {
+  display: flex;
+  gap: 200px;
+  position: relative;
+  z-index: 1;
+}
+
+
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.controls {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.controls button {
+  font-size: 22px;
+  padding: 6px 16px;
+  cursor: pointer;
+}
+
+.score {
+  color: white;
+  font-size: 20px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.board {
+  position: relative;
+  width: 230px;
+  height: 420px;
+}
+
+.card {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+}
+
+.base { z-index: 1; }
+
+.arc {
+  z-index: 2;
+  transition: transform 0.25s ease;
+  transform-origin: center center;
+}
+
+.hidden {
+  display: none;
+}
+
+.reset {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 28px;
+  font-size: 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #18e909;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.reset:hover {
+  background: #333;
+}
+
+@media (max-width: 768px) {
+
+  .app {
+    grid-template-columns: 1fr;   /* one column */
+    row-gap: 80px;                /* space between teams */
+  }
+
+  .team {
+    padding: 0;                   /* remove side padding */
+  }
+
+  .board {
+    transform: scale(0.9);        /* slightly smaller cards */
+  }
+
+  .reset {
+    bottom: 16px;
+    font-size: 14px;
+    padding: 8px 22px;
+  }
+}

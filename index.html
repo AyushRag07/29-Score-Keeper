@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>29 Dual Scoreboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video class="bg-video" autoplay muted loop playsinline>
+  <source src="assets/v2.mp4" type="video/mp4">
+</video>
+
+
+<div class="app">
+  <button class="reset" onclick="resetGame()">RESET</button>
+
+
+  <!-- TEAM A -->
+  <div class="team">
+    <div class="controls">
+      <button onclick="lose('A')">−</button>
+      <span class="score" id="scoreA">0</span>
+      <button onclick="win('A')">+</button>
+    </div>
+
+    <div class="board">
+      <img src="assets/Diamond.png" class="card base" id="redA">
+      <img src="assets/Club.png" class="card base hidden" id="blackA">
+      <img src="assets/commander.png" class="card arc" id="arcA">
+    </div>
+  </div>
+
+  <!-- TEAM B -->
+  <div class="team">
+    <div class="controls">
+      <button onclick="lose('B')">−</button>
+      <span class="score" id="scoreB">0</span>
+      <button onclick="win('B')">+</button>
+    </div>
+
+    <div class="board">
+      <img src="assets/Heart.png" class="card base" id="redB">
+      <img src="assets/Spade.png" class="card base hidden" id="blackB">
+      <img src="assets/commander.png" class="card arc" id="arcB">
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
