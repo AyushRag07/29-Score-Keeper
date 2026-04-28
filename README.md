@@ -47,12 +47,6 @@ Focus areas:
 
 ---
 
-## 📷 Preview
-
-![29 Score Keeper UI](./preview.png)
-
----
-
 ## 📌 Current Status
 
 🚧 Version 1.0 — Basic score tracking functionality implemented.
@@ -77,7 +71,7 @@ Focus areas:
 
 2. Navigate into the project folder:
     ```bash 
-    cd your-repo-name
+    cd 29 Score Keeper
 
 3. Open the app:
     Double-click index.html, or
