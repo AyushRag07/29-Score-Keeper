@@ -71,7 +71,7 @@ Focus areas:
 
 2. Navigate into the project folder:
     ```bash 
-    cd 29 Score Keeper
+    cd 29-Score-Keeper
 
 3. Open the app:
     Double-click index.html, or
